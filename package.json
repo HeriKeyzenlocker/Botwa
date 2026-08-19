@@ -1,0 +1,17 @@
+{
+  "name": "group-guardian-bot",
+  "version": "3.1.0",
+  "description": "WhatsApp Group Guardian Bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "chalk": "^5.3.0",
+    "pino": "^9.5.0"
+  },
+  "author": "HeriKeyzenlocker",
+  "license": "MIT"
+}

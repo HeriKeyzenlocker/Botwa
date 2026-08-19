@@ -1,0 +1,31 @@
+{
+  "premium": {
+    "enabled": true,
+    "features": {
+      "anti_link": true,
+      "anti_spam": true,
+      "welcome_message": true,
+      "goodbye_message": true,
+      "auto_moderation": true,
+      "advanced_logging": true
+    },
+    "users": [
+      {
+        "phone": "6282381374172",
+        "expiry": "2026-12-31",
+        "plan": "premium"
+      }
+    ],
+    "pricing": {
+      "monthly": 50000,
+      "yearly": 500000,
+      "lifetime": 1000000
+    }
+  },
+  "settings": {
+    "max_groups": 10,
+    "max_members": 500,
+    "auto_cleanup": true,
+    "backup_interval": 3600
+  }
+}
